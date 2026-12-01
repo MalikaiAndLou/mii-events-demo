@@ -1,0 +1,70 @@
+{
+  "records": [
+    {
+      "attributes": {"type": "Event__c", "referenceId": "eventA"},
+      "Name": "Riverside Tech Summit",
+      "Event_Date__c": "2027-03-14",
+      "Location__c": "Riverside Convention Center",
+      "Status__c": "Draft",
+      "Coordinator__c": "005jV000003vve9QAA"
+    },
+    {
+      "attributes": {"type": "Event__c", "referenceId": "eventB"},
+      "Name": "Harbor Charity Gala",
+      "Event_Date__c": "2027-04-02",
+      "Location__c": "Harbor Hotel Ballroom",
+      "Status__c": "Confirmed",
+      "Coordinator__c": "005jV000003if0vQAA"
+    },
+    {
+      "attributes": {"type": "Event__c", "referenceId": "eventC"},
+      "Name": "Northgate Supplier Briefing",
+      "Event_Date__c": "2027-05-20",
+      "Location__c": "Northgate Office",
+      "Status__c": "Confirmed",
+      "Coordinator__c": "005jV000003vve9QAA"
+    },
+    {
+      "attributes": {"type": "Event_Expense__c", "referenceId": "expA1"},
+      "Event__c": "@eventA",
+      "Amount__c": 1200,
+      "Category__c": "Venue",
+      "Status__c": "Pending"
+    },
+    {
+      "attributes": {"type": "Event_Expense__c", "referenceId": "expA2"},
+      "Event__c": "@eventA",
+      "Amount__c": 340,
+      "Category__c": "Meals",
+      "Status__c": "Submitted"
+    },
+    {
+      "attributes": {"type": "Event_Expense__c", "referenceId": "expB1"},
+      "Event__c": "@eventB",
+      "Amount__c": 2600,
+      "Category__c": "Lodging",
+      "Status__c": "Submitted"
+    },
+    {
+      "attributes": {"type": "Event_Expense__c", "referenceId": "expB2"},
+      "Event__c": "@eventB",
+      "Amount__c": 480,
+      "Category__c": "Meals",
+      "Status__c": "Approved"
+    },
+    {
+      "attributes": {"type": "Event_Expense__c", "referenceId": "expC1"},
+      "Event__c": "@eventC",
+      "Amount__c": 890,
+      "Category__c": "Travel",
+      "Status__c": "Submitted"
+    },
+    {
+      "attributes": {"type": "Event_Expense__c", "referenceId": "expC2"},
+      "Event__c": "@eventC",
+      "Amount__c": 215,
+      "Category__c": "Supplies",
+      "Status__c": "Pending"
+    }
+  ]
+}

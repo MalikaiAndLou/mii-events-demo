@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<DashboardFolder xmlns="http://soap.sforce.com/2006/04/metadata">
+    <folderShares>
+        <accessLevel>Manage</accessLevel>
+        <sharedTo>dancadwell.40cb0dcbca2b@agentforce.com</sharedTo>
+        <sharedToType>User</sharedToType>
+    </folderShares>
+    <folderShares>
+        <accessLevel>View</accessLevel>
+        <sharedTo>Expense_Specialists</sharedTo>
+        <sharedToType>Group</sharedToType>
+    </folderShares>
+    <name>MII Dashboards</name>
+</DashboardFolder>

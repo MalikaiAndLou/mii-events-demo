@@ -35,7 +35,7 @@ Real: the sharing rule and its recalculation, object and field permissions, the 
 flow and its stamps, the validation rule, the reports, the dashboard, the test block.
 
 Absent: everything around the model. No email, attachments, Chatter, approval process or
-record types. Status is hand-set. The dashboard bypasses sharing by design. Section 8 of the
+record types. Status is hand-set. The dashboard bypasses sharing by design. The final section of the
 build report lists each gap.
 
 ## Recording
@@ -62,4 +62,6 @@ it, and you can pick which role to sit in.
 - Who owns the dashboard's audience
 
 Daniel Cadwell
+
+
 

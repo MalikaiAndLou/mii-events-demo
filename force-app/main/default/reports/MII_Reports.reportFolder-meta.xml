@@ -1,7 +1,4 @@
-﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <ReportFolder xmlns="http://soap.sforce.com/2006/04/metadata">
     <name>MII Reports</name>
-    <sharedTo>
-        <group>Expense_Specialists</group>
-    </sharedTo>
 </ReportFolder>

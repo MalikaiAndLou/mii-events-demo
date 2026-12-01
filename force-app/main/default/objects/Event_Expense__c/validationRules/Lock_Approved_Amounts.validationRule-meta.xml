@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Lock_Approved_Amounts</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(OR(ISPICKVAL(Status__c,"Approved"),ISPICKVAL(Status__c,"Rejected")), OR(ISCHANGED(Amount__c),ISCHANGED(Category__c)))</errorConditionFormula>
+    <errorDisplayField>Amount__c</errorDisplayField>
+    <errorMessage>Amount and category are locked once an expense is approved or rejected.</errorMessage>
+</ValidationRule>

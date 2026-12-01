@@ -38,6 +38,16 @@
         <field>Event_Expense__c.Status__c</field>
         <readable>true</readable>
     </fieldPermissions>
+    <fieldPermissions>
+        <editable>true</editable>
+        <field>Event_Expense__c.Approved_By__c</field>
+        <readable>true</readable>
+    </fieldPermissions>
+    <fieldPermissions>
+        <editable>true</editable>
+        <field>Event_Expense__c.Approved_On__c</field>
+        <readable>true</readable>
+    </fieldPermissions>
     <objectPermissions>
         <allowCreate>true</allowCreate>
         <allowDelete>true</allowDelete>
@@ -57,4 +67,3 @@
         <viewAllRecords>true</viewAllRecords>
     </objectPermissions>
 </PermissionSet>
-

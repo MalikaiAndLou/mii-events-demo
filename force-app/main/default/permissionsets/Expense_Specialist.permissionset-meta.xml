@@ -1,5 +1,10 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
 <PermissionSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <applicationVisibilities>
+        <application>MII_Events</application>
+        <default>false</default>
+        <visible>true</visible>
+    </applicationVisibilities>
     <description>Approves and rejects expenses. Read-only on the parent event.</description>
     <hasActivationRequired>false</hasActivationRequired>
     <label>Expense Specialist</label>
@@ -67,3 +72,4 @@
         <viewAllRecords>false</viewAllRecords>
     </objectPermissions>
 </PermissionSet>
+
